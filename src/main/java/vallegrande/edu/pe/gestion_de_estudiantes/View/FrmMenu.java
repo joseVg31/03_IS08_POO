@@ -1,4 +1,5 @@
 package vallegrande.edu.pe.gestion_de_estudiantes.View;
+// Diseño mejorado del menu principal
 
 import javax.swing.*;
 import java.awt.*;
