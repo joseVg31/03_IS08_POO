@@ -1,4 +1,5 @@
 package vallegrande.edu.pe.gestion_de_estudiantes.Controller;
+// Validaciones completas para el módulo de estudiantes
 
 import vallegrande.edu.pe.gestion_de_estudiantes.Dao.EstudianteDAO;
 import vallegrande.edu.pe.gestion_de_estudiantes.model.Estudiante;
