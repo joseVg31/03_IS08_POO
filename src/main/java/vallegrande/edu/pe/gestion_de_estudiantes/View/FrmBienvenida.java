@@ -19,7 +19,7 @@ public class FrmBienvenida extends JFrame {
                 g2.setPaint(new GradientPaint(0, 0, new Color(33, 97, 140), 0, getHeight(), new Color(52, 152, 219)));
                 g2.fillRect(0, 0, getWidth(), getHeight());
             }
-        };
+        }; 
         GridBagConstraints gbc = new GridBagConstraints();
         gbc.insets = new Insets(12, 20, 12, 20);
         gbc.gridx = 0;
