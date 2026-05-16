@@ -1,4 +1,5 @@
 package vallegrande.edu.pe.gestion_de_estudiantes.Dao;
+// Implementacion del registro de estudiantes en BD
 
 import vallegrande.edu.pe.gestion_de_estudiantes.model.Estudiante;
 import java.sql.*;
